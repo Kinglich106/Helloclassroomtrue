@@ -1,0 +1,4 @@
+a.out
+a.exe
+.pytest_cache
+__pycache__
